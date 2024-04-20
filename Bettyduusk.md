@@ -1,3 +1,4 @@
+
 Welcome to the Bettyduusk wiki!
 <!DOCTYPE html>
 <html lang="en">
